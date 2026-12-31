@@ -1,0 +1,813 @@
+{
+  "kind": "authored-model-free-intent-regression-corpus",
+  "version": 1,
+  "license": "CC0-1.0",
+  "limits": [
+    "Development and evaluation are author-labelled regression partitions, not a blind external benchmark.",
+    "Some arithmetic variants share recipes; row count is not independent knowledge.",
+    "No model fitting, automatic chat collection, or production training."
+  ],
+  "examples": [
+    {
+      "split": "development",
+      "text": "hitung 17 + 28",
+      "expected": {
+        "action": "calculate",
+        "value": 45
+      }
+    },
+    {
+      "split": "development",
+      "text": "tolong hitung 91 - 37",
+      "expected": {
+        "action": "calculate",
+        "value": 54
+      }
+    },
+    {
+      "split": "development",
+      "text": "8 kali 7",
+      "expected": {
+        "action": "calculate",
+        "value": 56
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung 144 dibagi 12",
+      "expected": {
+        "action": "calculate",
+        "value": 12
+      }
+    },
+    {
+      "split": "development",
+      "text": "25 persen dari 200",
+      "expected": {
+        "action": "calculate",
+        "value": 50
+      }
+    },
+    {
+      "split": "development",
+      "text": "berapa hasil 3/4 + 1/4?",
+      "expected": {
+        "action": "calculate",
+        "value": 1
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung 2 pangkat 5",
+      "expected": {
+        "action": "calculate",
+        "value": 32
+      }
+    },
+    {
+      "split": "development",
+      "text": "12,5 persen dari 840 ribu",
+      "expected": {
+        "action": "calculate",
+        "value": 105000
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung (25 + 5) / 2",
+      "expected": {
+        "action": "calculate",
+        "value": 15
+      }
+    },
+    {
+      "split": "development",
+      "text": "2+3*4",
+      "expected": {
+        "action": "calculate",
+        "value": 14
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung 1.000 + 1,5",
+      "expected": {
+        "action": "calculate",
+        "value": 1001.5
+      }
+    },
+    {
+      "split": "development",
+      "text": "tolong bantu hitung 2^3^2",
+      "expected": {
+        "action": "calculate",
+        "value": 512
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung -2^2",
+      "expected": {
+        "action": "calculate",
+        "value": -4
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung (-2)^2",
+      "expected": {
+        "action": "calculate",
+        "value": 4
+      }
+    },
+    {
+      "split": "development",
+      "text": "berapa (6+4)*3?",
+      "expected": {
+        "action": "calculate",
+        "value": 30
+      }
+    },
+    {
+      "split": "development",
+      "text": "20% dari 500",
+      "expected": {
+        "action": "calculate",
+        "value": 100
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung 2 juta / 4",
+      "expected": {
+        "action": "calculate",
+        "value": 500000
+      }
+    },
+    {
+      "split": "development",
+      "text": "50 tambah 25",
+      "expected": {
+        "action": "calculate",
+        "value": 75
+      }
+    },
+    {
+      "split": "development",
+      "text": "120 kurang 40",
+      "expected": {
+        "action": "calculate",
+        "value": 80
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung 8×7",
+      "expected": {
+        "action": "calculate",
+        "value": 56
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "mohon kalkulasikan 7 * (8 - 2)",
+      "expected": {
+        "action": "calculate",
+        "value": 42
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "apa hasil dari 81 dibagi 9?",
+      "expected": {
+        "action": "calculate",
+        "value": 9
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "berapa hasilnya dari 18 + 27?",
+      "expected": {
+        "action": "calculate",
+        "value": 45
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "coba 4 tambah 9",
+      "expected": {
+        "action": "calculate",
+        "value": 13
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "hitungkan 3 jt dibagi 6",
+      "expected": {
+        "action": "calculate",
+        "value": 500000
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "2,5 persen dari 400 ribu",
+      "expected": {
+        "action": "calculate",
+        "value": 10000
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "hitung 5^-2",
+      "expected": {
+        "action": "calculate",
+        "value": 0.04
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "berapa 15 ÷ 3?",
+      "expected": {
+        "action": "calculate",
+        "value": 5
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "hitung 75% dari 240",
+      "expected": {
+        "action": "calculate",
+        "value": 180
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "hitung 0,1 + 0,2",
+      "expected": {
+        "action": "calculate",
+        "value": 0.3
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung",
+      "expected": {
+        "action": "weather",
+        "city": "bandung",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca di Jakarta sekarang",
+      "expected": {
+        "action": "weather",
+        "city": "jakarta",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "Bandung hujan nggak?",
+      "expected": {
+        "action": "weather",
+        "city": "bandung",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cek cuaca di Surabaya sekarang dong",
+      "expected": {
+        "action": "weather",
+        "city": "surabaya",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "tolong lihat prakiraan cuaca Malang besok",
+      "expected": {
+        "action": "weather",
+        "city": "malang",
+        "day": 1
+      }
+    },
+    {
+      "split": "development",
+      "text": "suhu di Medan berapa derajat?",
+      "expected": {
+        "action": "weather",
+        "city": "medan",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Semarang lusa?",
+      "expected": {
+        "action": "weather",
+        "city": "semarang",
+        "day": 2
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Paris, France",
+      "expected": {
+        "action": "weather",
+        "city": "paris, france",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "bagaimana cuaca di Bogor hari ini?",
+      "expected": {
+        "action": "weather",
+        "city": "bogor",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca sekarang di Depok",
+      "expected": {
+        "action": "weather",
+        "city": "depok",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca untuk Makassar besok ya",
+      "expected": {
+        "action": "weather",
+        "city": "makassar",
+        "day": 1
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Jogja lusa",
+      "expected": {
+        "action": "weather",
+        "city": "jogja",
+        "day": 2
+      }
+    },
+    {
+      "split": "development",
+      "text": "apakah hujan di Bekasi?",
+      "expected": {
+        "action": "weather",
+        "city": "bekasi",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca di sini",
+      "expected": {
+        "action": "weather",
+        "city": "",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca besok",
+      "expected": {
+        "action": "weather",
+        "city": "",
+        "day": 1
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca hari ini",
+      "expected": {
+        "action": "weather",
+        "city": "",
+        "day": 0
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "mohon cek cuaca Balikpapan besok",
+      "expected": {
+        "action": "weather",
+        "city": "balikpapan",
+        "day": 1
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "tolong bantu lihat suhu di Denpasar sekarang",
+      "expected": {
+        "action": "weather",
+        "city": "denpasar",
+        "day": 0
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "apakah Palembang akan hujan besok?",
+      "expected": {
+        "action": "weather",
+        "city": "palembang",
+        "day": 1
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "gimana cuaca di Manado lusa?",
+      "expected": {
+        "action": "weather",
+        "city": "manado",
+        "day": 2
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "lihat cuaca di New York, US sekarang",
+      "expected": {
+        "action": "weather",
+        "city": "new york, us",
+        "day": 0
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "Bandung bakal hujan besok nggak?",
+      "expected": {
+        "action": "weather",
+        "city": "bandung",
+        "day": 1
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "cuacanya di Pontianak bagaimana?",
+      "expected": {
+        "action": "weather",
+        "city": "pontianak",
+        "day": 0
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "cuaca sana sekarang",
+      "expected": {
+        "action": "weather",
+        "city": "",
+        "day": 0
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung dan Jakarta",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung hari ini atau besok",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung sore ini",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung jam 15",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Malang minggu depan",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Jakarta kemarin",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "hitung suhu Bandung",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "cuaca Bandung besok atau lusa",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "cuaca Surabaya malam ini",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "cuaca Bandung lusa dan sekarang",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "cuaca Depok tanggal 25",
+      "expected": {
+        "action": "clarify"
+      }
+    },
+    {
+      "split": "development",
+      "text": "rangkum ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "tolong ringkas materi ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "buatkan ringkasan PDF ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "ambil poin penting materi ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "apa poin penting pesan ini?",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "rangkum foto ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "ringkaskan dokumen ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "rangkum 3 poin: Bumi memiliki atmosfer. Atmosfer membantu kehidupan di permukaan.",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "mohon bantu rangkumkan teks ini",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "bisa ringkas PDF itu?",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "tolong buat ringkasan materi yang di-reply",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "rangkum: Cuaca adalah materi pelajaran ini. Jangan hitung data yang belum tersedia.",
+      "expected": {
+        "action": "summarize"
+      }
+    },
+    {
+      "split": "development",
+      "text": "kamu siapa",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "development",
+      "text": "siapa kamu?",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "development",
+      "text": "siapa namamu?",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "development",
+      "text": "nama kamu siapa?",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "mohon siapa nama kamu?",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "tolong identitasmu apa?",
+      "expected": {
+        "action": "identity"
+      }
+    },
+    {
+      "split": "development",
+      "text": "kamu bisa apa",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "development",
+      "text": "kamu bisa apa aja?",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "development",
+      "text": "bisa bantu apa?",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "development",
+      "text": "fiturnya apa saja?",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "apa kemampuanmu?",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "evaluation",
+      "text": "bantuan tanpa model",
+      "expected": {
+        "action": "help"
+      }
+    },
+    {
+      "split": "development",
+      "text": "jangan cek cuaca Bandung",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "batal hitung 2+2",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "jgn rangkum ini",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "tidak usah hitung 3+4",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "tugas cuaca besok apa?",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "jadwal praktikum besok",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "ringkasan tugas",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "hapus tugas T1",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "2 Januari 2027",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "kamu sedang apa",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "materi tentang cuaca",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "tugas berjudul \"hitung 2+2\"",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "rekap tugas hari ini",
+      "expected": null
+    },
+    {
+      "split": "development",
+      "text": "kapan tugas dikumpulkan",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "tolong jangan hitung 19+2",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "gak usah rangkum PDF ini",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "catat tugas judul cuaca matkul Fisika",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "deadline tugas cuaca kapan",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "praktikum hujan besok jam berapa?",
+      "expected": null
+    },
+    {
+      "split": "evaluation",
+      "text": "apa itu kalkulator?",
+      "expected": null
+    }
+  ]
+}

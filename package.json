@@ -1,0 +1,42 @@
+{
+    "name": "vclass-bot",
+    "version": "1.0.0",
+    "description": "Bot WhatsApp asisten kelas: tugas per grup, jadwal praktikum, pengingat otomatis WIB, NLU bahasa Indonesia, materi Google Drive, pencarian jurnal, dan asisten pribadi.",
+    "main": "index.js",
+    "engines": {
+        "node": ">=24.0.0"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "test": "node --test --test-concurrency=1 tests/*.test.js"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/RakaAmar18/vclass-bot.git"
+    },
+    "keywords": [
+        "whatsapp-bot",
+        "baileys",
+        "academic",
+        "classroom",
+        "education",
+        "indonesia",
+        "vclass"
+    ],
+    "author": "RakaAmar18",
+    "license": "MIT",
+    "dependencies": {
+        "@hapi/boom": "^9.1.3",
+        "@whiskeysockets/baileys": "^6.7.24",
+        "chalk": "^4.1.2",
+        "cheerio": "^1.2.0",
+        "google-auth-library": "11.3.1",
+        "ipaddr.js": "^2.5.0",
+        "moment-timezone": "^0.5.48",
+        "node-cache": "^5.1.2",
+        "node-cron": "^4.6.0",
+        "pdfjs-dist": "6.4.299",
+        "pino": "^7.11.0",
+        "sharp": "0.35.5"
+    }
+}

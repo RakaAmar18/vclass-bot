@@ -1,0 +1,23 @@
+node_modules/
+session/
+session.*/
+.env
+.env.*
+!.env.example
+database/*.json
+database/*.tmp
+.memory/
+
+# Local AI/LM experiments (kept out of the academic bot repository)
+training/
+training-runs/
+.venv-vclass-ai/
+run_vclass.py
+test_v1_interactive.py
+__pycache__/
+*.pyc
+
+# Service-account and OAuth credentials belong outside this repository.
+*service-account*.json
+*service_account*.json
+*oauth*.json
